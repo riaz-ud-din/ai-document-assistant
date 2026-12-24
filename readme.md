@@ -1,6 +1,12 @@
 # AI Document Assistant
 
-Ask questions about PDF, DOCX, TXT and MD files. Answers come from your documents, with sources.
+**Live app:** https://ai-document-assisttantt.streamlit.app/
+
+## Introduction
+
+AI Document Assistant helps you find answers in your documents without reading them from start to finish. Upload PDF, DOCX, TXT or MD files, or load them from a Google Drive link, then ask a question in plain language.
+
+The app uses Retrieval-Augmented Generation (RAG): it finds the most relevant parts of your documents with semantic and keyword search, then a Groq-hosted model answers from those parts. The retrieved text is shown below each answer, with the filename and page number where available, so you can check it.
 
 ## Setup (Python 3.12)
 
@@ -46,3 +52,7 @@ Private files are not supported. Upload native Google Docs as DOCX for reliable 
 - The embedding model works best with English.
 - "Summarize the whole document" only sees the top 5 chunks.
 - Retrieved text is sent to Groq, so avoid confidential files unless that is acceptable.
+
+## Author
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/riaz-ud-din-0918a3271/).
